@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 18:59:31 CST",
-  "generated_at_unix": 1798369171,
+  "generated_at": "2026-12-28 20:52:44 CST",
+  "generated_at_unix": 1798462364,
   "update_schedule": "Daily at 12:00 CST (UTC+8)",
   "sources": {
     "dns": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt",
@@ -88,5 +88,5 @@
     ]
   },
   "total_rules": 344684,
-  "processing_time_seconds": 0.77
+  "processing_time_seconds": 0.86
 }
